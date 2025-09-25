@@ -3,12 +3,6 @@
 Thanks for your interest in improving this repository. The goal of this project is to provide clear, reusable assets (questionnaires, checklists, templates, and optional automation) that accelerate assessments and migrations from other DevOps platforms to GitHub.
 
 ---
-## Ways to Contribute
-- **Improve the assessment questionnaire**: Add/adjust tabs, fields, data validation, or formulas.
-- **Add migration templates**: Sample GitHub Actions workflows, CODEOWNERS examples, governance policy templates.
-- **Provide scripts/automation**: PowerShell / Python utilities for repo inventory, permission mapping, or bulk migration tasks.
-- **Enhance documentation**: Clarify steps, add diagrams, decision matrices, or FAQs.
-- **Report issues**: Gaps, ambiguity, inaccuracies, or suggestions for new sections.
 
 ---
 ## Before You Start
